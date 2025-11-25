@@ -117,9 +117,10 @@ public class LoginServlet extends HttpServlet {
 }
 </details>
 Contributors
-Prachi Mishra
-Priya Dixit
-Sweta Jha
+Aman katiyar 
+Aditi Rajput 
+Shubham Kumar Jha 
+Aditiya Sharma 
 
 License
 This project is for academic purposes under Galgotias University.
